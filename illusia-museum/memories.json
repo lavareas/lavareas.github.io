@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "title": "Illusia Living Memory Archive",
+  "notice": "These are player recollections, not confirmed game rules. They are leads for independent verification before use in restoration requirements.",
+  "categories": [
+    "Races and character stats",
+    "Guilds and classes",
+    "Abilities and spells",
+    "Combat and progression",
+    "World, places and lore",
+    "Social life and community",
+    "Other or unsure"
+  ],
+  "records": [
+    {
+      "id": "MEM-001",
+      "title": "Vampire stat caps",
+      "category": "Races and character stats",
+      "tags": [
+        "vampire",
+        "health",
+        "energy",
+        "stamina",
+        "maximum stats"
+      ],
+      "era": "Unknown",
+      "source": "Player recollection",
+      "attribution": "Anonymous player",
+      "confidence": "Unverified",
+      "verification_status": "Not independently verified",
+      "claim": "Vampires at max level had 1000 Health, 1000 Energy and 1000 Stamina.",
+      "rules_to_verify": [
+        "Race-dependent resource caps",
+        "Maximum level or training condition",
+        "Whether Health, Energy and Stamina were the exact names"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "MEM-002",
+      "title": "Guilds and Enchanter spells",
+      "category": "Guilds and classes",
+      "tags": [
+        "guilds",
+        "classes",
+        "enchanter",
+        "backlash",
+        "immunity"
+      ],
+      "era": "Unknown",
+      "source": "Player recollection",
+      "attribution": "Anonymous player",
+      "confidence": "Unverified",
+      "verification_status": "Not independently verified",
+      "claim": "Guilds were the equivalent of classes. The Enchanter guild featured the abilities Backlash and Immunity.",
+      "rules_to_verify": [
+        "Whether guilds defined class mechanics",
+        "Enchanter spell list",
+        "Names and acquisition requirements of Backlash and Immunity"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "MEM-003",
+      "title": "Immunity",
+      "category": "Abilities and spells",
+      "tags": [
+        "enchanter",
+        "spell",
+        "damage",
+        "duration",
+        "rank",
+        "skill"
+      ],
+      "era": "Unknown",
+      "source": "Player recollection",
+      "attribution": "Anonymous player",
+      "confidence": "Unverified",
+      "verification_status": "Not independently verified",
+      "claim": "Immunity was a rank 10 Enchanter spell that reduced all damage taken to 1 per hit. It lasted up to 30 seconds when fully maxed out at 100.",
+      "rules_to_verify": [
+        "Spell rank and skill cap",
+        "Damage reduction per hit",
+        "Duration scaling and maximum duration",
+        "Exceptions, cooldown, and casting cost"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "MEM-004",
+      "title": "The guild training matrix",
+      "category": "Guilds and classes",
+      "tags": [
+        "guild",
+        "class",
+        "matrix",
+        "cross-class",
+        "mage",
+        "warrior",
+        "skill cap"
+      ],
+      "era": "Unknown",
+      "source": "Player recollection",
+      "attribution": "Anonymous player",
+      "confidence": "Unverified",
+      "verification_status": "Not independently verified",
+      "claim": "The guild matrix prevented mages from becoming perfect warriors. High-ranked skills from other classes could only be trained so far.",
+      "rules_to_verify": [
+        "Cross-guild skill ceilings",
+        "Rank requirements and training matrix",
+        "Whether guild distance changed the skill cap",
+        "Era when this system was introduced"
+      ],
+      "evidence": []
+    }
+  ]
+}
